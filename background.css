@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* WRAPPER */
+#wrapper {
+    max-width: 1800px;
+    min-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: black;
+    position: sticky;
+    top: 0;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: grey;
+    font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: white;
+    text-decoration: underline;
+}
+/* HERO */
+.hero {
+    position: relative;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centering */
+    align-items: center;     /* horizontal centering */
+    text-align: center;
+    overflow: hidden;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 600px; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ensures video fills container */
+}
+
+.hero .text {
+    position: relative; /* text stays in flow above the video */
+    text-align: center;
+    font-size: 3.5em;
+    color: #ffffff;
+    font-family: Impact, sans-serif;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+}
+
+/* SERVICE STYLE */
+.service {
+    width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    background: #111;
+    color: white;
+    border-left: 6px solid #2347a8;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.service h2 {
+    color: #2559b8;
+    margin-bottom: 15px;
+}
+
+.service p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* IMAGES */
+.service img {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* LIST */
+dl {
+    margin-top: 10px;
+}
+
+dt {
+    color: #1f71dd;
+    font-weight: bold;
+}
+
+dd {
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #2347a8;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #1a2f73;
+}
+
+/* Leave Review Form: JavaJam style */
+
+.review-form {
+    padding: 2em;
+}
+
+.review-form label {
+    float: left;
+    display: block;
+    text-align: right;
+    width: 8em;
+    padding-right: 1em;
+    margin-bottom: 1em;
+}
+
+.review-form input{
+    display: block;
+    margin-bottom: 1em;
+    width: 300px; 
+    padding: 0.5em;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+#mySubmit {
+    margin-left: 9.5em;
+    padding: 10px 20px;
+    background-color: #2347a8;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#mySubmit:hover {
+    background-color: #1a2f73;
+}
+
+footer {
+    text-align: center;
+    background: #1a1a1a;
+    color: #ccc;
+    padding: 40px;
+}
+
+footer a {
+    color: #ff4d4d;
+    text-decoration: none;
+}
+
+.nav-links a.active{color: #ffffff;}

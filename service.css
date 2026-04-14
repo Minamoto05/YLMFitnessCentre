@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* WRAPPER */
+#wrapper {
+    max-width: 1800px;
+    min-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+/* NAVBAR (same as index) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: black;
+    position: sticky;
+    top: 0;
+}
+
+.logo img {
+    height: 50px;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: grey;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+.hero {
+    position: relative;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical centering */
+    align-items: center;     /* horizontal centering */
+    text-align: center;
+    overflow: hidden;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 600px; 
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ensures video fills container */
+}
+
+.hero .text {
+    position: relative; /* text stays in flow above the video */
+    text-align: center;
+    font-size: 3.5em;
+    color: #ffffff;
+    font-family: Impact, sans-serif;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.8);
+}
+
+
+.service {
+    width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    background: #111;
+    color: white;
+    border-left: 6px solid #2347a8;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+
+.service h2 {
+    color: #2559b8;
+    margin-bottom: 15px;
+}
+
+
+.service p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+
+.service img {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+
+.coach {
+    display: inline-block;
+    width: 30%;
+    margin: 10px 1%;
+}
+
+.coach img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.nutrition-box {
+    margin-top: 20px;
+}
+
+.nutrition-box p {
+    background: #1c1c1c;
+    padding: 15px;
+    border-left: 4px solid #2849b8;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* MEMBERSHIP */
+.plans {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.plan {
+    display: inline-block;
+    width: 28%;
+    margin: 10px;
+    padding: 20px;
+    background: #1c1c1c;
+    border-radius: 10px;
+    border: 2px solid #2559b8;
+    transition: 0.3s;
+}
+
+.plan h3 {
+    color: #4da6ff;
+    margin-bottom: 10px;
+}
+
+.plan:hover {
+    background: #2559b8;
+}
+
+/* LIST */
+dl {
+    margin-top: 10px;
+}
+
+dt {
+    color: #2965c0;
+    font-weight: bold;
+}
+
+dd {
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+a {
+    color: #2a7da3;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    background: #1a1a1a;
+    color: #ccc;
+    padding: 40px;
+}
+
+footer a {
+    color: #ff4d4d;
+    text-decoration: none;
+}
+.nav-links a.active{color: #ffffff;}

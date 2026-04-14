@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>YLM Fitness Centre</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+
+    <body>
+        <div id="wrapper">
+            <audio id="bgMusic" loop>
+                <source src="audio/backgroundmusic.mpeg" type="audio/mpeg">
+            </audio>
+            
+            <button onclick="document.getElementById('bgMusic').play()">Play Music</button>
+            <button onclick="document.getElementById('bgMusic').pause()">Pause</button>
+
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="images/logo.jpeg" alt="YLM Fitness Logo" height="50">
+                </div>
+
+                <div class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="service.html">Services</a>
+                    <a href="structure.html">Organisation</a>
+                    <a href="background.html">About Us</a>
+                </div>
+            </nav>
+
+            <div class="hero">
+                <video autoplay muted loop>
+                    <source src="video/mainpage.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <div class="text">
+                    Welcome to YLM Fitness Centre
+                </div>
+            </div>
+
+            <div class="intro">
+                <h2>Brief of Us</h2>
+                <p>YLM Fitness Centre is a place where you can improve yourself, build self-esteem, and confidence. You can train alone, in a group, or with coach assistance. Our aim is to create an energetic environment filled with positive vibes, providing a proper way to relieve stress after a long day.</p>
+                <p>We offer a diverse range of programs tailored to every fitness level, from HIIT and strength conditioning to personalised nutrition coaching. At YLM Fitness, you’re part of a supportive community celebrating every milestone you achieve.</p>
+                <p>Our certified coaches provide expert guidance and personalised adjustments to ensure you reach your goals safely and efficiently.</p>
+            </div>
+
+            <div class="video">
+                <h2>Overview of Our Fitness Centre</h2>
+                <video controls>
+                    <source src="video/overview.mp4" type="video/mp4">
+                </video>
+            </div>
+
+
+            <!-- PRICING -->
+            <div class="fitness-balance">
+
+                <!-- LEFT -->
+                <div class="fitness-left">
+                    <h2>BALANCE FITNESS</h2>
+
+                    <p>
+                        Many beginners still believe in “no pain, no gain”. 
+                        But with proper guidance, you can train smarter and safer.
+                    </p>
+
+                    <p>
+                        At YLM Fitness Centre, we help you build strength, flexibility 
+                        and endurance efficiently.
+                    </p>
+
+                    <p>Our programs include:</p>
+                    <ol>
+                        <li>Strength Training</li>
+                        <li>Mobility Training</li>
+                        <li>Weight Loss Program</li>
+                    </ol>
+
+                    <a href="pricing.html" class="btn-start">GET STARTED</a>
+                </div>
+
+                <div class="fitness-right">
+
+                    <div class="fitness-item">
+                        <img src="images/equipment1.png" alt="strength">
+                        <div>
+                            <h3>STRENGTH TRAINING</h3>
+                            <p>Build muscle using modern gym equipment.</p>
+                        </div>
+                    </div>
+
+                    <div class="fitness-item">
+                        <img src="images/equipment2.png" alt="mobility">
+                        <div>
+                            <h3>MOBILITY</h3>
+                            <p>Improve flexibility and prevent injuries.</p>
+                        </div>
+                    </div>
+
+                    <div class="fitness-item">
+                        <img src="images/equipment3.jpg" alt="weight loss">
+                        <div>
+                            <h3>WEIGHT LOSS</h3>
+                            <p>Burn calories and achieve your ideal body.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="services">
+                <h2>Our Services</h2>
+                <p>We provide services ranging from walk-in training to personal coaching, ensuring you have a progressive workout. Consultation sessions can be arranged by our coaches to help meet your targets. Basic amenities are also available for all members. Learn more on our <a href="services.html">Services</a> page.</p>
+            </div>
+
+            <footer>
+                &copy; 2026 YLM Fitness Centre Co. All rights reserved.<br>
+                Email: <a href="mailto:YLMfitnesscentre.co@gmail.com">YLMfitnesscentre.co@gmail.com</a> | Contact: 010-359-8820
+            </footer>
+
+        </div>
+    </body>
+</html>
